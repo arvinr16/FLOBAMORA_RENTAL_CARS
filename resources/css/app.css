@@ -1,0 +1,193 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source "../**/*.blade.php";
+@source "../**/*.js";
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    --color-forest-950: #062817;
+    --color-forest-900: #0B3D24;
+    --color-forest-800: #0E4D2D;
+    --color-forest-700: #14633B;
+    --color-forest-600: #1C7C4B;
+    --color-forest-500: #229459;
+    --color-forest-100: #E6F4EC;
+    --color-forest-50: #F2F9F5;
+
+    --color-canvas: #F9FAF9;
+    --color-charcoal: #1E2421;
+    --color-amber-brand: #B45309;
+}
+
+:root {
+    --bg-canvas: #F9FAF9;
+    --bg-surface: #FFFFFF;
+    --bg-subtle: #F3F6F4;
+    --border-soft: #E5EBE7;
+    --text-main: #111827;
+    --text-body: #37413B;
+    --text-muted: #5F6D64;
+}
+
+.dark {
+    --bg-canvas: #0D1310;
+    --bg-surface: #151E1A;
+    --bg-subtle: #1C2722;
+    --border-soft: #26342D;
+    --text-main: #F1F5F2;
+    --text-body: #CBD5CE;
+    --text-muted: #93A49A;
+    color-scheme: dark;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background-color: var(--bg-canvas);
+        color: var(--text-main);
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+        transition: background-color 0.2s ease, color 0.2s ease;
+    }
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+.surface-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-soft);
+    border-radius: 1rem;
+    transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.25s ease;
+}
+
+.surface-card-hover {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-soft);
+    border-radius: 1rem;
+    transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.surface-card-hover:hover {
+    box-shadow: 0 12px 28px -12px rgba(11, 61, 36, 0.14);
+    border-color: #C9D8CE;
+}
+
+.dark .surface-card-hover:hover {
+    box-shadow: 0 12px 28px -12px rgba(0, 0, 0, 0.5);
+    border-color: #364B40;
+}
+
+.surface-subtle {
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border-soft);
+}
+
+.text-heading {
+    color: var(--text-main);
+}
+
+.text-body {
+    color: var(--text-body);
+}
+
+.text-muted {
+    color: var(--text-muted);
+}
+
+.border-soft {
+    border-color: var(--border-soft);
+}
+
+.input-clean {
+    width: 100%;
+    border-radius: 0.625rem;
+    border: 1px solid var(--border-soft);
+    background-color: var(--bg-subtle);
+    color: var(--text-main);
+    transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    outline: none;
+}
+
+.input-clean:focus {
+    border-color: #14633B;
+    background-color: var(--bg-surface);
+    box-shadow: 0 0 0 3px rgba(20, 99, 59, 0.12);
+}
+
+.dark .input-clean:focus {
+    border-color: #34D399;
+    box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.14);
+}
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: #0B3D24;
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 0.625rem;
+    transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #14633B;
+    box-shadow: 0 6px 16px -6px rgba(11, 61, 36, 0.4);
+}
+
+.dark .btn-primary {
+    background-color: #16653E;
+    color: #ffffff;
+}
+
+.dark .btn-primary:hover {
+    background-color: #1D7F4E;
+}
+
+.btn-primary:active {
+    transform: translateY(1px);
+}
+
+.btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: var(--bg-surface);
+    color: var(--text-main);
+    border: 1px solid var(--border-soft);
+    font-weight: 600;
+    border-radius: 0.625rem;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-secondary:hover {
+    background-color: var(--bg-subtle);
+    border-color: #14633B;
+}
+
+.dark .btn-secondary:hover {
+    border-color: #34D399;
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    body, .dark body {
+        background-color: #ffffff !important;
+        color: #111827 !important;
+    }
+}
