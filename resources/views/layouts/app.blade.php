@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', 'Rental Mobil Flobamora Jogja — Sewa Mobil & Tour Yogyakarta')</title>
+    <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg') }}">
+    <link rel="icon" type="image/png" sizes="192x192" href="{{ asset('favicon.png') }}">
+    <link rel="shortcut icon" href="{{ asset('favicon.ico') }}">
+    <link rel="apple-touch-icon" href="{{ asset('favicon.png') }}">
     <script>
         (function () {
             const saved = localStorage.getItem('flobamora-theme');
@@ -25,11 +29,7 @@
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16">
                 <a href="{{ route('home') }}" class="flex items-center gap-2.5 group shrink-0">
-                    <div class="w-9 h-9 rounded-xl bg-forest-900 dark:bg-forest-700 text-white flex items-center justify-center transition">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l1.5-4.5A2 2 0 018.4 7h7.2a2 2 0 011.9 1.5L19 13m-14 0v5a1 1 0 001 1h1a1 1 0 001-1v-1h8v1a1 1 0 001 1h1a1 1 0 001-1v-5m-14 0h14M7.5 16h.01M16.5 16h.01" />
-                        </svg>
-                    </div>
+                    <img src="{{ asset('images/logo-flobamora.svg') }}" alt="Logo Flobamora" class="w-9 h-9 rounded-xl shadow-xs">
                     <div class="leading-tight">
                         <span class="block text-base font-extrabold tracking-tight text-heading">Flobamora</span>
                         <span class="block text-[11px] font-medium text-muted">Rental &amp; Tour Jogja</span>

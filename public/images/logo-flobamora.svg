@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="flbBg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14633B"/>
+      <stop offset="100%" stop-color="#082E1B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Square Badge -->
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#flbBg)"/>
+  <rect x="38" y="38" width="436" height="436" rx="98" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="4"/>
+
+  <!-- Subtle Road Arc Accent -->
+  <path d="M108 366 Q256 322 404 366" stroke="#F59E0B" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Minimalist Front Car Silhouette -->
+  <!-- Roof & Windshield -->
+  <path d="M158 228 L184 162 C190 148 204 140 220 140 H292 C308 140 322 148 328 162 L354 228 Z"
+        fill="#FFFFFF"/>
+  <!-- Inner Windshield Cutout -->
+  <path d="M182 220 L201 172 C205 163 213 158 223 158 H289 C299 158 307 163 311 172 L330 220 Z"
+        fill="#0B3D24"/>
+
+  <!-- Car Main Body -->
+  <rect x="122" y="218" width="268" height="92" rx="28" fill="#FFFFFF"/>
+
+  <!-- Side Mirrors -->
+  <rect x="106" y="206" width="26" height="16" rx="8" fill="#FFFFFF"/>
+  <rect x="380" y="206" width="26" height="16" rx="8" fill="#FFFFFF"/>
+
+  <!-- Headlights (Warm Gold Accent) -->
+  <circle cx="168" cy="264" r="18" fill="#F59E0B"/>
+  <circle cx="344" cy="264" r="18" fill="#F59E0B"/>
+
+  <!-- Front Grille Bar -->
+  <rect x="212" y="254" width="88" height="20" rx="10" fill="#0B3D24"/>
+
+  <!-- Wheels -->
+  <rect x="148" y="302" width="46" height="34" rx="12" fill="#FFFFFF"/>
+  <rect x="318" y="302" width="46" height="34" rx="12" fill="#FFFFFF"/>
+</svg>
